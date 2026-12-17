@@ -59,5 +59,3 @@ For the listed product details, including its stated ingredient and strength, vi
 Annavail 10 is listed as a 10 mg oxandrolone tablet. Although oxandrolone has limited medical applications, it is a prescription medicine that can carry important liver, cardiovascular, hormonal and other health risks. Its use should be considered only for an appropriate medical reason and under qualified supervision. Avoid relying on bodybuilding claims or online testimonials when evaluating a medicine. For questions about **annavail 10 mg** or whether oxandrolone is appropriate in a particular situation, contact a qualified healthcare professional or pharmacist.
 
 ---
-
-**Medical disclaimer:** This article is for general educational purposes and does not provide a diagnosis, treatment recommendation or prescribing instructions. Product information and approved indications may vary by country. Always follow local regulations, the official prescribing information and advice from a qualified healthcare professional.
